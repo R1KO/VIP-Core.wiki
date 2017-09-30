@@ -1,1 +1,2 @@
-sdf
+- [[VIP] Главная](https://github.com/R1KO/VIP-Core/wiki/[VIP]-Главная)
+- [[VIP-Core] Установка](https://github.com/R1KO/VIP-Core/wiki/[VIP-Core]-Установка)
