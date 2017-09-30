@@ -3,4 +3,4 @@
 
 Для навигации по Wiki используйте меню справа ->
 
-<font size="5" color="red" face="Arial">asdП</font>
+<font color="#ff0000">asdП</font>
