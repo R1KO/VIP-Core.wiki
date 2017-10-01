@@ -5,6 +5,6 @@
 - [[VIP Core] Команды](https://github.com/R1KO/VIP-Core/wiki/[VIP-Core]-Команды)
 - [[VIP Core] Обновление](https://github.com/R1KO/VIP-Core/wiki/[VIP-Core]-Обновление)
 -----
-- Модули
+- [VIP Modules]
 -----
 - [[VIP] Частые проблемы и их решения](https://github.com/R1KO/VIP-Core/wiki/[VIP]-Частые-проблемы-и-их-решения)
