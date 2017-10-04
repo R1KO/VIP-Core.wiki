@@ -4,6 +4,7 @@
 - [[VIP Core] Настройка](https://github.com/R1KO/VIP-Core/wiki/[VIP-Core]-Настройка)
 - [[VIP Core] Команды](https://github.com/R1KO/VIP-Core/wiki/[VIP-Core]-Команды)
 - [[VIP Core] Обновление](https://github.com/R1KO/VIP-Core/wiki/[VIP-Core]-Обновление)
+- [[VIP Core] Компиляция](https://github.com/R1KO/VIP-Core/wiki/[VIP-Core]-Компиляция)
 -----
 - [VIP Modules]
 -----
